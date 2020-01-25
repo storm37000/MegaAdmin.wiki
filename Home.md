@@ -4,4 +4,8 @@ Welcome to the MegaAdmin wiki!
 
 Screenshot is of an early state of the program and may change later!
 
-type `new` to start up another server, use the left and right arrow keys to switch server tabs.
+type `new` to start up another server
+
+Use the left and right arrow keys to switch server tabs.
+
+type `quit` to stop the server in the current tab.
